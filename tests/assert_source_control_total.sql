@@ -21,8 +21,7 @@
 -- data means it cannot.
 --
 -- THIS IS THE CHECK THAT CATCHES A SILENT PARTIAL LOAD — the same idea as reconciling
--- record counts against the source system at Caplin Point in 2018, and the control
--- totals blocking layer promotion at Tokio Marine now.
+-- record counts against the source system after a batch load.
 -- ============================================================================
 
 with expected as (

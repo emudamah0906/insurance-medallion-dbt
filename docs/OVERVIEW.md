@@ -91,8 +91,7 @@ perfectly healthy doing it.
 **Solved by:** control totals that arrive **with the data**, and get checked against what
 landed. Row count and hash total, the way a real batch interface sends a trailer record.
 
-This is the same check run at Caplin Point in 2018 against plant systems, and at Tokio
-Marine today blocking promotion between layers. **Three industries, one habit.**
+This is the same idea as reconciling a batch load against its source system.
 
 ---
 
